@@ -20,6 +20,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Devices", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, griffelib to 2.4.1, mkdocstrings to 1.0.8, mkdocstrings-python to 2.0.11, pre-commit to 4.7.0, types-pyyaml to 6.0.12.20261113 and uv to 0.13.10; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5; CI installs uv 0.13.10, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.5 and types-pyyaml to 6.0.12.20261122; the rejection lock moves coverage to 7.17.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.18.0 and filelock to 4.3.0; the rejection lock moves coverage to 7.18.0. The move to filelock 4.3.0 fixes the open security advisories Dependabot reports for it (three medium and three low). The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
