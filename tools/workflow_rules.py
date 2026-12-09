@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "0bd5df39d42b6a023c43c92132d2a099d29ecbd4f70b03e85344c83bfca8f2d4"
+PROVENANCE_SHA256 = "e3b65b97b4a338e1f6cb41228f4a2065b5ab25af2c8d51e399ac49c1d8d78dc7"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -30,7 +30,7 @@ SCORECARD = (
     "docker://ghcr.io/ossf/scorecard-action@sha256:"
     "1e1481c65fc2407d3fd6ab18a23c741eb4d1c0d9359ebafc4b3ab13aa61d8627"
 )
-UV_CHECKSUM = "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
+UV_CHECKSUM = "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
 MAX_BYTES = 262_144
 
 
@@ -137,7 +137,7 @@ def _action_valid(action: str, inputs: object) -> bool:
         return inputs == {"persist-credentials": False, "fetch-depth": 0}
     if action == SETUP_UV:
         return (
-            inputs.get("version") == "0.13.12"
+            inputs.get("version") == "0.13.13"
             and inputs.get("python-version") == "3.13.16"
             and inputs.get("checksum") == UV_CHECKSUM
             and inputs.get("python-arch") == "x86_64"
