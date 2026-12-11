@@ -1,0 +1,29 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Circuit Devices",
+  "description": "Architecture-only repository validation tooling and design for deterministic semiconductor device physics and compact-model extraction: TCAD drift-diffusion studies, wafer scribe-line anchoring and Verilog-A/OSDI compact-model candidates with passivity and charge-conservation checks. No TCAD study runner, compact-model extractor, OSDI compiler wrapper or qualified record schema is released.",
+  "version": "0.1.0",
+  "datePublished": "2026-12-08",
+  "identifier": "https://doi.org/10.5281/zenodo.24983415",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "codeRepository": "https://github.com/anulum/circuit-devices",
+  "issueTracker": "https://github.com/anulum/circuit-devices/issues",
+  "readme": "https://github.com/anulum/circuit-devices/blob/main/README.md",
+  "url": "https://anulum.li/",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0009-3560-0851",
+      "givenName": "Miroslav",
+      "familyName": "Šotek"
+    }
+  ],
+  "keywords": [
+    "TCAD simulation",
+    "compact modelling",
+    "OSDI Verilog-A",
+    "evidence provenance"
+  ],
+  "programmingLanguage": "Python"
+}
