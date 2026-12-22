@@ -23,10 +23,12 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - TCAD meshes, process parameters and Verilog-A sources;
 - bench `I-V`/`C-V` captures and wafer scribe-line distributions.
 
 They grant no authority to:
+
 - overwrite a production technology profile without an approved change proposal;
 - link `GPL` Verilog-A compilers in-process;
 - extrapolate compact models silently outside their conformal domain.

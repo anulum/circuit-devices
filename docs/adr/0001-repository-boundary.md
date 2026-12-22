@@ -17,6 +17,7 @@ Standard digital or open-PDK designs consume existing compact models from Circui
 ## Decision
 
 **What Circuit Devices owns:**
+
 - device study;
 - compact-model candidate;
 
@@ -38,5 +39,6 @@ Standard digital or open-PDK designs consume existing compact models from Circui
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Devices stays optional for standard digital flows while anchoring custom and post-silicon `OSDI` models cleanly;
 - Circuit Technology updates only on approved, physics-checked candidates.

@@ -31,6 +31,7 @@ Circuit Devices is part of the **SC Neuromorphic Computing Systems** group (SC-N
 </p>
 
 **What does not exist yet:**
+
 - a TCAD study runner, parameter extractor or `OSDI` compact-model qualifier;
 - a registered runtime record schema;
 - a qualified custom compact model.
@@ -58,12 +59,14 @@ Circuit Devices is part of the **SC Neuromorphic Computing Systems** group (SC-N
 **Capability registration and handoffs:** Registers under the specialist tool-profile manifest with Circuit Core and supplies compact-model candidates to Circuit Analog, Circuit Technology, Circuit Lab, Circuit Manufacturing and Circuit Acceptance.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every TCAD simulation and compact-model extraction flow works deterministically without machine learning (`DEVSIM`, Apache-2.0).
 - Candidate equations from symbolic regression (`PySR`, Apache-2.0) or TCAD fits never enter Circuit Technology directly: they must compile via separate-process `OpenVAF-Reloaded` (`GPL-3.0`), pass passivity, charge-conservation, dual-SPICE and conformal shift-deferral gates, and carry an approved change proposal.
 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -84,6 +87,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -117,6 +121,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

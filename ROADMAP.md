@@ -13,6 +13,7 @@ CIRCUIT-DEVICES — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ CIRCUIT-DEVICES — repository foundation
 3. **Passivity, Gummel symmetry, charge-conservation and `WAT`/`PCM` error-anchoring validators.**
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - promoting a compact-model candidate into Circuit Technology;
 - public activation and release.
 

@@ -13,10 +13,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-DEVICES",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "eb1b214496b6d6fa27bdd2023d55f1b0144c7fc5ee414659ecace52cae30f0e1",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "7395ca81d67b73208d63d596e8d19e74f82470b34885ddfdfc817f2e4d8bb94c",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
