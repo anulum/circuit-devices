@@ -46,6 +46,6 @@ They grant no authority to:
 
 ## Residuals named, not removed
 
-- **Unmeasured wafer lots.** Lot-to-lot drift beyond characterised `WAT`/`PCM` wafers is flagged by conformal shift deferral rather than predicted silently.
+- **Unmeasured wafer lots.** Lot-to-lot drift beyond characterised `WAT`/`PCM` wafers is not predicted. Conformal shift deferral covers a new lot only when whole lots were the groups of its calibration; a calibration on wafers or sites of known lots says nothing about it.
 
 **Not claimed:** no isolation, physical, statistical, safety or durability guarantee is claimed by this foundation.
